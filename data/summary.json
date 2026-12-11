@@ -2,73 +2,73 @@
   {
     "symbol": "MSFT",
     "name": "Microsoft Corporation",
-    "changePercent": -3.98,
-    "marketCap": 3400.380186624
+    "changePercent": -3.56,
+    "marketCap": 3279.407546368
   },
   {
     "symbol": "AAPL",
     "name": "Apple Inc.",
-    "changePercent": -0.5,
-    "marketCap": 5119.251841024
+    "changePercent": -3.08,
+    "marketCap": 4961.72269568
   },
   {
     "symbol": "NVDA",
     "name": "NVIDIA Corporation",
-    "changePercent": 2.28,
-    "marketCap": 3207.20470016
+    "changePercent": -5.46,
+    "marketCap": 3013.680037888
   },
   {
     "symbol": "GOOG",
     "name": "Alphabet Inc.",
-    "changePercent": -0.52,
-    "marketCap": 3424.985284608
+    "changePercent": -3.68,
+    "marketCap": 3298.971877376
   },
   {
     "symbol": "AMZN",
     "name": "Amazon.com, Inc.",
-    "changePercent": -0.72,
-    "marketCap": 2784.92348416
+    "changePercent": -2.97,
+    "marketCap": 2702.0951552
   },
   {
     "symbol": "META",
     "name": "Meta Platforms, Inc.",
-    "changePercent": -1.43,
-    "marketCap": 1664.54755328
+    "changePercent": -0.28,
+    "marketCap": 1659.869724672
   },
   {
     "symbol": "TSLA",
     "name": "Tesla, Inc.",
-    "changePercent": -4.3,
-    "marketCap": 1379.591520256
+    "changePercent": -0.33,
+    "marketCap": 1375.045943296
   },
   {
     "symbol": "NFLX",
     "name": "Netflix, Inc.",
-    "changePercent": 0.81,
-    "marketCap": 246.133178368
+    "changePercent": 0.08,
+    "marketCap": 246.338502656
   },
   {
     "symbol": "AMD",
     "name": "Advanced Micro Devices, Inc.",
-    "changePercent": 4.51,
-    "marketCap": 724.670480384
+    "changePercent": -6.94,
+    "marketCap": 674.356527104
   },
   {
     "symbol": "IBM",
     "name": "International Business Machines Corporation",
-    "changePercent": -0.91,
-    "marketCap": 268.026806272
+    "changePercent": -1.84,
+    "marketCap": 263.102742528
   },
   {
     "symbol": "INTC",
     "name": "Intel Corporation",
-    "changePercent": 3.97,
-    "marketCap": 305.878237184
+    "changePercent": -7.42,
+    "marketCap": 283.18318592
   },
   {
     "symbol": "PYPL",
     "name": "PayPal Holdings, Inc.",
-    "changePercent": -0.53,
-    "marketCap": 47.189700608
+    "changePercent": -3.96,
+    "marketCap": 45.320716288
   }
 ]
