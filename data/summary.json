@@ -1,74 +1,74 @@
 [
   {
     "symbol": "MSFT",
-    "name": "Microsoft Corporation",
-    "changePercent": 1.46,
-    "marketCap": 3406.840987648
+    "name": "MSFT",
+    "changePercent": NaN,
+    "marketCap": 0.0
   },
   {
     "symbol": "AAPL",
-    "name": "Apple Inc.",
-    "changePercent": 1.26,
-    "marketCap": 4970.151673856
+    "name": "AAPL",
+    "changePercent": NaN,
+    "marketCap": 0.0
   },
   {
     "symbol": "NVDA",
-    "name": "NVIDIA Corporation",
-    "changePercent": 0.16,
-    "marketCap": 3394.560065536
+    "name": "NVDA",
+    "changePercent": NaN,
+    "marketCap": 0.0
   },
   {
     "symbol": "GOOG",
-    "name": "Alphabet Inc.",
-    "changePercent": 2.61,
-    "marketCap": 3514.485702656
+    "name": "GOOG",
+    "changePercent": NaN,
+    "marketCap": 0.0
   },
   {
     "symbol": "AMZN",
-    "name": "Amazon.com, Inc.",
-    "changePercent": 1.98,
-    "marketCap": 2915.438166016
+    "name": "AMZN",
+    "changePercent": NaN,
+    "marketCap": 0.0
   },
   {
     "symbol": "META",
-    "name": "Meta Platforms, Inc.",
-    "changePercent": 1.41,
-    "marketCap": 1846.858612736
+    "name": "META",
+    "changePercent": NaN,
+    "marketCap": 0.0
   },
   {
     "symbol": "TSLA",
-    "name": "Tesla, Inc.",
-    "changePercent": -0.46,
-    "marketCap": 1547.662917632
+    "name": "TSLA",
+    "changePercent": NaN,
+    "marketCap": 0.0
   },
   {
     "symbol": "NFLX",
-    "name": "Netflix, Inc.",
-    "changePercent": 2.5,
-    "marketCap": 258.985984
+    "name": "NFLX",
+    "changePercent": NaN,
+    "marketCap": 0.0
   },
   {
     "symbol": "AMD",
-    "name": "Advanced Micro Devices, Inc.",
-    "changePercent": -1.54,
-    "marketCap": 835.70884608
+    "name": "AMD",
+    "changePercent": NaN,
+    "marketCap": 0.0
   },
   {
     "symbol": "IBM",
-    "name": "International Business Machines Corporation",
-    "changePercent": 1.76,
-    "marketCap": 265.99481344
+    "name": "IBM",
+    "changePercent": NaN,
+    "marketCap": 0.0
   },
   {
     "symbol": "INTC",
-    "name": "Intel Corporation",
-    "changePercent": 0.68,
-    "marketCap": 314.64800256
+    "name": "INTC",
+    "changePercent": NaN,
+    "marketCap": 0.0
   },
   {
     "symbol": "PYPL",
-    "name": "PayPal Holdings, Inc.",
-    "changePercent": 0.09,
-    "marketCap": 46.035083264
+    "name": "PYPL",
+    "changePercent": NaN,
+    "marketCap": 0.0
   }
 ]
